@@ -1,0 +1,7 @@
+{
+  "name": "KOOLIE - Smart Construction Workforce Connection",
+  "description": "An Industry 4.0 platform connecting construction workers with jobs and essential materials in Tamil Nadu. Features smart AI matching and bilingual support.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
